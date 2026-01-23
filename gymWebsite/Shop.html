@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Shop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:'Archivo Black',sans-serif;
+      background-color:#000;
+      color:#fff;
+    }
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 15vh;
+  z-index: 10;
+  background: #fff;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  padding: 10px 80px;
+}
+
+header img {
+  height: 40px;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  font-size: 16px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  padding: 8px 14px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+padding: 8px 30px;
+  color: orangered;
+  border: 2px solid #000;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+}
+    .shop-section{
+      text-align:center;
+      padding:100px 20px;
+    }
+
+    .shop-section h1{
+      color: orangered;
+      font-size:60px;
+      margin-bottom:20px;
+    }
+    .shop-section p{
+      font-size:18px;
+      margin-bottom:60px;
+      color:#ccc;
+    }
+
+    .card-container{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:30px;
+    }
+
+    .card{
+      width:260px;
+      height:370px;
+      background:#111;
+      border:2px solid #fff;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:2px 6px 15px rgba(255,255,255,0.2);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.05);
+      box-shadow:4px 10px 25px rgba(255,255,255,0.4);
+    }
+    .card:hover h3{
+    color: orangered;
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card h3{
+      margin:15px 0;
+      font-size:22px;
+    }
+
+    .card p{
+      font-size:15px;
+      color:#ccc;
+      padding:0 15px;
+      margin-bottom:15px;
+    }
+
+    .card button{
+      background:#f66;
+      color:#fff;
+      border:none;
+      padding:10px 20px;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+      border-radius:8px;
+    }
+    .card button:hover{
+      background:#fff;
+      color:#000;
+    }
+footer {
+      background: #111;
+      color: #f1f1f1;
+      padding: 50px 0 20px;
+      border-top: 2px solid orangered;
+    }
+
+    .footer-container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 220px;
+      margin: 10px 0;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 15px;
+      color: orangered;
+      font-size: 1.2rem;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-column ul li a {
+      color: #ccc;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .footer-column ul li a:hover {
+      color: orangered;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      font-size: 14px;
+      color: #aaa;
+      border-top: 1px solid #333;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://gym-store.axiomthemes.com/wp-content/uploads/2023/10/logo-1.png" alt="Gym Logo">
+      <nav>
+    <a href="./index.html"><i class="ri-home-4-fill"></i>Home</a>
+    <a href="./memberShip.html"><i class="ri-vip-diamond-fill"></i>Membership</a>
+    <a href="./Shop.html"><i class="ri-store-3-line"></i>Shop</a>
+    <a href="./contact.html"><i class="ri-contacts-book-2-fill"></i>Contact Us</a>
+  </nav>
+  </header>
+
+  <section class="shop-section">
+    <h1>Shop Supplements</h1>
+    <p>Fuel your workouts with our premium supplements</p>
+
+    <div class="card-container">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1595348020949-87cdfbb44174?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHByb3RlaW58ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=400">
+        <h3>Whey Protein</h3>
+        <p>Pure protein to help muscle recovery & growth.</p>
+        <button>$30</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1693996045435-af7c48b9cafb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y3JlYXRpbmV8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=400">
+        <h3>Creatine</h3>
+        <p>Boost energy and power for intense workouts.</p>
+        <button>$25</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1693996047008-1b6210099be1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHJlJTIwd29ya291dHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=400">
+        <h3>Pre-Workout</h3>
+        <p>Get explosive focus and strength before training.</p>
+        <button>$20</button>
+      </div>
+
+      <div class="card">
+        <img src="https://rukminim2.flixcart.com/image/480/480/xif0q/protein-supplement/d/3/z/bcaa-bcca-100-micronized-300gm-green-apple-flavor-pack-of-1-usk-original-imahfpqgevfszteh.jpeg?q=90">
+        <h3>BCAA</h3>
+        <p>Essential amino acids for muscle endurance.</p>
+        <button>$18</button>
+      </div>
+      <!-- shaker proteinbar yogamats bag  -->
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511909525232-61113c912358?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZmF0JTIwYnVybmluZ3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=400">
+        <h3>Fat Burner</h3>
+        <p>Accelerate fat loss and boost metabolism.</p>
+        <button>$22</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1593188543121-6441d07ad2e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2hha2VyfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=400">
+        <h3>Shakers</h3>
+        <p>Stay Hydrated and Healthy</p>
+        <button>$4</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1629214831802-bb2a07f9517e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cHJvdGVpbiUyMGJhcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=400">
+        <h3>Protein Bars</h3>
+        <p>intake protein easily</p>
+        <button>$8</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600881333168-2ef49b341f30?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHlvZ2ElMjBtYXR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=400">
+        <h3>Yoga Mats</h3>
+        <p>For Stretching And Yoga</p>
+        <button>$16</button>
+      </div>
+      <div class="card">
+        <img src="https://plus.unsplash.com/premium_photo-1680390327010-09e627ebd475?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGJhZ3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=400">
+        <h3>Bag</h3>
+        <p>For Gym</p>
+        <button>$20</button>
+      </div>
+    </div>
+  </section>
+  <br>
+     <footer>
+      <div class="footer-container">
+        <div class="footer-column"style="margin-left: -30px;">
+          <h3>About Us</h3>
+          <p>We provide top-class gym facilities and sports training with professional trainers and modern equipment.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./memberShip.html">Membership</a></li>
+            <li><a href="./Shop.html">Trainers</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <p>Email: iamabdullah256@gmail.com</p>
+          <p>Phone: +92 320 8483651</p>
+          <p>Location: Lahore, Pakistan</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+         2025 Gym & Sports Complex Made By <span style="color: orangered;">Abdullah Saeed</span>
+      </div>
+    </footer>
+</body>
+</html>
